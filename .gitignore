@@ -43,5 +43,4 @@ google-services.json
 
 # Android Profiling
 *.hprof
-config.bat
 node_modules
